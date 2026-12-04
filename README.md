@@ -1,5 +1,9 @@
 # Integration Payload Validator
 
+[![CI](https://github.com/JSP-IT/integration-payload-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/integration-payload-validator/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/JSP-IT/integration-payload-validator)](https://github.com/JSP-IT/integration-payload-validator/releases)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 Validate explicitly supplied **JSON** and **XML** integration payloads against **JSON Schema** and **XML Schema (XSD)**, as a .NET library or a command-line tool.
 
 - **One result model for both formats.** Every payload is `valid`, `invalid` or `error`, with coded issues and the line, column and path where they occur, whenever the parser reports them reliably.
