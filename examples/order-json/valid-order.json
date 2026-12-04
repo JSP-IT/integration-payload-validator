@@ -1,0 +1,9 @@
+{
+  "orderId": "SO-000123",
+  "orderDate": "2026-12-01",
+  "customerId": "CUST-0042",
+  "lines": [
+    { "sku": "ABC-1001", "quantity": 2, "unitPrice": { "amount": 19.90, "currency": "EUR" } },
+    { "sku": "XYZ-2002", "quantity": 1, "unitPrice": { "amount": 5.00, "currency": "EUR" } }
+  ]
+}

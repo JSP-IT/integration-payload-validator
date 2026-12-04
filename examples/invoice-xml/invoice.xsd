@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns="urn:example:invoice:1"
+           targetNamespace="urn:example:invoice:1"
+           elementFormDefault="qualified">
+  <xs:include schemaLocation="common-types.xsd"/>
+  <xs:element name="invoice">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="invoiceNumber">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="INV-[0-9]{6}"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+        <xs:element name="issueDate" type="xs:date"/>
+        <xs:element name="supplier" type="xs:string"/>
+        <xs:element name="line" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="description" type="xs:string"/>
+              <xs:element name="quantity" type="xs:positiveInteger"/>
+              <xs:element name="unitPrice" type="AmountType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="total" type="AmountType"/>
+      </xs:sequence>
+      <xs:attribute name="currency" type="CurrencyType" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

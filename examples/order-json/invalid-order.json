@@ -1,0 +1,9 @@
+{
+  "orderId": "order 123",
+  "orderDate": "2026-13-45",
+  "lines": [
+    { "sku": "ABC-1001", "quantity": 0, "unitPrice": { "amount": 19.90, "currency": "GBP" } },
+    { "sku": "XYZ-2002", "unitPrice": { "amount": -5, "currency": "EUR" } }
+  ],
+  "internalNote": "Synthetic value that should never appear in reports"
+}
