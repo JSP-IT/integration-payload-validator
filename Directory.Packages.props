@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Runtime dependencies (shipped). Keep this list short; see docs/dependencies.md. -->
+    <PackageVersion Include="NJsonSchema" Version="11.6.2" />
+    <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+
+    <!-- Test only (not shipped). -->
+    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+  </ItemGroup>
+</Project>
