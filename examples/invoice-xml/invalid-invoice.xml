@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice xmlns="urn:example:invoice:1" currency="GBP">
+  <invoiceNumber>INV-47</invoiceNumber>
+  <issueDate>2026-12-01</issueDate>
+  <supplier>Example Supplier Oy</supplier>
+  <line>
+    <description>Synthetic consulting hour</description>
+    <quantity>0</quantity>
+    <unitPrice>secret-price-value</unitPrice>
+  </line>
+  <total>285.001</total>
+</invoice>

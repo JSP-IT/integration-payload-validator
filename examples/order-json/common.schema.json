@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "money": {
+      "type": "object",
+      "required": ["amount", "currency"],
+      "additionalProperties": false,
+      "properties": {
+        "amount": { "type": "number", "minimum": 0, "multipleOf": 0.01 },
+        "currency": { "type": "string", "enum": ["EUR", "SEK", "NOK", "USD"] }
+      }
+    }
+  }
+}
