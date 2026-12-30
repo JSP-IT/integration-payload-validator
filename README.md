@@ -3,6 +3,8 @@
 [![CI](https://github.com/JSP-IT/integration-payload-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/integration-payload-validator/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/JSP-IT/integration-payload-validator)](https://github.com/JSP-IT/integration-payload-validator/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+![.NET 10](https://img.shields.io/badge/.NET-10-512bd4)
+![JSON Schema and XSD](https://img.shields.io/badge/JSON%20Schema%20%7C%20XSD-555555)
 
 Validate explicitly supplied **JSON** and **XML** integration payloads against **JSON Schema** and **XML Schema (XSD)**, as a .NET library or a command-line tool.
 
